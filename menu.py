@@ -1,4 +1,4 @@
-""" menu.py - Menu principal et gestion des états du jeu HexaMaster """
+""" menu.py - Menu principal et gestion des états du jeu HexMaster """
 # pylint: disable=no-member missing-function-docstring
 import sys
 import os
@@ -17,7 +17,7 @@ from placement import PlacementPhase
 from const import D_DISPLAY_MODE, D_AIDES, BLEU, BLANC
 
 
-class HexaMaster:
+class HexMaster:
     def __init__(self):
         pygame.init()
 
@@ -46,7 +46,7 @@ class HexaMaster:
                 pygame.RESIZABLE
             )
 
-        pygame.display.set_caption("HexaMaster")
+        pygame.display.set_caption("HexMaster")
         self.clock = pygame.time.Clock()
 
         self.font_big = pygame.font.SysFont(None, 80)
@@ -800,7 +800,7 @@ class HexaMaster:
 
     def afficher_menu(self):
         self.screen.fill(BLANC)
-        title = self.font_big.render("HexaMaster", True, BLEU)
+        title = self.font_big.render("HexMaster", True, BLEU)
         self.screen.blit(title, (self.screen.get_width() //
                          2 - title.get_width()//2, 100))
         for b in self.boutons_menu:

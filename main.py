@@ -1,5 +1,5 @@
-""" Main entry point for the HexaMaster game application """
-from menu import HexaMaster
+""" Main entry point for the HexMaster game application """
+from menu import HexMaster
 
 if __name__ == "__main__":
-    HexaMaster().run()
+    HexMaster().run()

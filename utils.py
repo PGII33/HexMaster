@@ -1,4 +1,4 @@
-""" Utilitaires divers pour HexaMaster """
+""" Utilitaires divers pour HexMaster """
 import tempfile
 import sys
 import os

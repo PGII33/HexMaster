@@ -1,4 +1,4 @@
-""" Module des unités du jeu HexaMaster """
+""" Module des unités du jeu HexMaster """
 # pylint: disable=line-too-long
 from collections import deque
 import animations
